@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #0ff;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid #0ff;
+    border-radius: 10px;
+    padding: 20px;
+    background: #222;
+}
+h1 {
+    text-align: center;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+}
+.status {
+    text-align: center;
+    margin: 10px 0;
+    font-style: italic;
+}
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+button {
+    background: #333;
+    color: #0ff;
+    border: 1px solid #0ff;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.chat {
+    background: #000;
+    border: 1px solid #0ff;
+    border-radius: 5px;
+    padding: 10px;
+    min-height: 200px;
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.message {
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.user {
+    background: #0ff;
+    color: #000;
+    align-self: flex-end;
+}
+.assistant {
+    background: #444;
+    color: #0ff;
+    align-self: flex-start;
+}
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+#textInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #0ff;
+    border-radius: 5px;
+    background: #333;
+    color: #0ff;
+}
