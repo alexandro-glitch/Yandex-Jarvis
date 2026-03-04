@@ -1,6 +1,6 @@
 // Настройки Яндекс Cloud (ЗАМЕНИ НА СВОИ!!!)
 const YANDEX_API_KEY = 'AQVNyEPW5q_Zr3hDx6YcsfjqKg64nylCXL6WY12_';
-const FOLDER_ID = 'ajem45ki2ho7k1v5hhg7';
+const FOLDER_ID = 'aje4bg53c9iqlpdssb5c';
 
 // Элементы интерфейса
 const startBtn = document.getElementById('startBtn');
